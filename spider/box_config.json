@@ -1,0 +1,14 @@
+{
+  "sites": [
+    {
+      "key": "cms10",
+      "name": "非凡资源(CMS10)",
+      "type": 3,
+      "api": "https://gcore.jsdelivr.net/gh/linmo1020/chaoshan-tv-sources@master/spider/cms10.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://api.ffzyapi.com"
+    }
+  ]
+}
